@@ -33,10 +33,10 @@ bridge README for installation and tab-scoped permissions.
    Firefox handles the extension installation. No signed package is supplied yet.
 4. In Firefox, select a tab and explicitly start Mira Firefox Assist for it.
 
-Installation stops with an explanation if run as root, outside a desktop
-session, or with a HOME directory that does not match the installing user. The
-extension link does not install or change Firefox policies by itself. The
-`setup-bridge.sh` script remains available for manual setup.
+Host setup is skipped with a log warning if run as root, outside a desktop
+session, or with a HOME directory that does not match the installing user.
+This does not block other modules. Run `bash setup-bridge.sh` as the Firefox
+user if setup was skipped. The link does not change Firefox policies.
 
 When the bridge is inside this PyGDO checkout, session snapshots and action
 queues use the checkout's `temp/mira_firefox_assist/` directory. Treat this

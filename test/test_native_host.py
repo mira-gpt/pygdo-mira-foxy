@@ -54,9 +54,12 @@ class ModuleInstallTest(unittest.IsolatedAsyncioTestCase):
     async def test_root_is_rejected(self):
         from gdo.mira_foxy.module_mira_foxy import module_mira_foxy
 
-        with patch('os.geteuid', return_value=0):
-            with self.assertRaises(RuntimeError):
-                await module_mira_foxy().gdo_install()
+        with patch('os.geteuid', return_value=0), \
+             patch('gdo.mira_foxy.module_mira_foxy.Logger.warning') as warn, \
+             patch('gdo.mira_foxy.native_host.install_native_host') as install:
+            await module_mira_foxy().gdo_install()
+            warn.assert_called_once()
+            install.assert_not_called()
 
 
 if __name__ == '__main__':
