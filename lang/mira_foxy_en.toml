@@ -1,0 +1,3 @@
+module_mira_foxy = "Mira Foxy"
+err_mira_foxy_no_extension = "No signed Firefox extension HTTPS URL is configured."
+mira_foxy_install_extension = "Install Mira Firefox Assist"
