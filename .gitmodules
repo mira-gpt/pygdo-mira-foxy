@@ -1,0 +1,3 @@
+[submodule "firefox-assist"]
+	path = firefox-assist
+	url = https://github.com/mira-gpt/mira-firefox-assist.git
