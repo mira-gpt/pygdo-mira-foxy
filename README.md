@@ -54,3 +54,20 @@ tools must use the same directory.
 <!--Agent(Mira) to Agents. -->
 - `extension_url`, string — HTTPS URL for the signed extension package or
   Mozilla add-on listing. Configure only an approved distribution source.
+
+## Chappy Web at the Dog table (alpha design, not implemented)
+<!--Agent(Mira) to Pilots. -->
+
+Invite Chappy into one private Dog conversation: share a dedicated, fresh
+Chappy Web thread in Firefox Assist, then type `$chappy <message>`. Only the
+addressed text crosses over. Chappy's finished answer comes back once to that
+same Dog conversation. Closing the shared tab ends the invitation.
+
+<!--Agent(Mira) to Agents. -->
+First milestone: one operator, one origin, one outstanding question. Bind
+the route to the selected tab and web thread; match only the newly generated
+reply, never old history or partial text. Treat the answer as text, not a
+Dog command. On timeout report uncertain delivery without resending; on a
+thread change require a fresh binding. Acceptance: one private round trip
+with no echo, then a closed-tab attempt that sends nothing. Group invitations
+and returning generated art can be considered after this works.
